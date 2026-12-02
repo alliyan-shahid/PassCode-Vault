@@ -1,0 +1,3 @@
+cryptography>=46.0.0,<51
+customtkinter>=6.0.0,<7
+Pillow>=10.0.0,<14
